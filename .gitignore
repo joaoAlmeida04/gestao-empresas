@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+Servers/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Configuração local e credenciais
+.env
+
+# Sistema operacional e logs
+.DS_Store
+Thumbs.db
+*.log
